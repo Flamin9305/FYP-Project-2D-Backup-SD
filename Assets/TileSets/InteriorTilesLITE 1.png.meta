@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: d7ab92af1b0304e9abbc5ac509f4062a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1470214897091995503
+    second: InteriorTilesLITE 1_0
+  - first:
+      213: 683122766672783558
+    second: InteriorTilesLITE 1_1
+  - first:
+      213: 8047332501726818780
+    second: InteriorTilesLITE 1_2
+  - first:
+      213: -6854697193601437068
+    second: InteriorTilesLITE 1_3
+  - first:
+      213: -5668419314922935225
+    second: InteriorTilesLITE 1_4
+  - first:
+      213: -1199324204277831347
+    second: InteriorTilesLITE 1_5
+  - first:
+      213: -6936165171021910118
+    second: InteriorTilesLITE 1_6
+  - first:
+      213: 3038920096242887015
+    second: InteriorTilesLITE 1_7
+  - first:
+      213: -4871512252153042951
+    second: InteriorTilesLITE 1_8
+  - first:
+      213: 9092764721342908587
+    second: InteriorTilesLITE 1_9
+  - first:
+      213: -2869888959058719976
+    second: InteriorTilesLITE 1_10
+  - first:
+      213: 6212177153132172817
+    second: InteriorTilesLITE 1_11
+  - first:
+      213: 5036270542035502757
+    second: InteriorTilesLITE 1_12
+  - first:
+      213: -812190449929263944
+    second: InteriorTilesLITE 1_13
+  - first:
+      213: -8798262892693139811
+    second: InteriorTilesLITE 1_14
+  - first:
+      213: -1256089860252678758
+    second: InteriorTilesLITE 1_15
+  - first:
+      213: 1787872391973910715
+    second: InteriorTilesLITE 1_16
+  - first:
+      213: 7156371614585342956
+    second: InteriorTilesLITE 1_17
+  - first:
+      213: 57377300338933766
+    second: InteriorTilesLITE 1_18
+  - first:
+      213: -8693314476153619417
+    second: InteriorTilesLITE 1_19
+  - first:
+      213: 6467357336429743818
+    second: InteriorTilesLITE 1_20
+  - first:
+      213: 3644097002631838401
+    second: InteriorTilesLITE 1_21
+  - first:
+      213: -6036770353248491987
+    second: InteriorTilesLITE 1_22
+  - first:
+      213: -3979686774364186800
+    second: InteriorTilesLITE 1_23
+  - first:
+      213: -4242337648729437225
+    second: InteriorTilesLITE 1_24
+  - first:
+      213: 1062147218019158180
+    second: InteriorTilesLITE 1_25
+  - first:
+      213: -6132913691282810297
+    second: InteriorTilesLITE 1_26
+  - first:
+      213: -6854356947144341206
+    second: InteriorTilesLITE 1_27
+  - first:
+      213: -7596957924658686682
+    second: InteriorTilesLITE 1_28
+  - first:
+      213: 5623462349382919108
+    second: InteriorTilesLITE 1_29
+  - first:
+      213: 3067601692759544324
+    second: InteriorTilesLITE 1_30
+  - first:
+      213: -8421446921093755185
+    second: InteriorTilesLITE 1_31
+  - first:
+      213: -8282318787551597137
+    second: InteriorTilesLITE 1_32
+  - first:
+      213: 3015048316582632670
+    second: InteriorTilesLITE 1_33
+  - first:
+      213: 6782874021503045594
+    second: InteriorTilesLITE 1_34
+  - first:
+      213: 6792206788218182555
+    second: InteriorTilesLITE 1_35
+  - first:
+      213: -7988033097246641853
+    second: InteriorTilesLITE 1_36
+  - first:
+      213: -4716420765776428942
+    second: InteriorTilesLITE 1_37
+  - first:
+      213: -36248680677311357
+    second: InteriorTilesLITE 1_38
+  - first:
+      213: 2955599739285054827
+    second: InteriorTilesLITE 1_39
+  - first:
+      213: 3444547247347144542
+    second: InteriorTilesLITE 1_40
+  - first:
+      213: 7016855711354959712
+    second: InteriorTilesLITE 1_41
+  - first:
+      213: 3697100753327836560
+    second: InteriorTilesLITE 1_42
+  - first:
+      213: -4412788727151406025
+    second: InteriorTilesLITE 1_43
+  - first:
+      213: 6689628085124728456
+    second: InteriorTilesLITE 1_44
+  - first:
+      213: -4625724591444686445
+    second: InteriorTilesLITE 1_45
+  - first:
+      213: 6321014495600959491
+    second: InteriorTilesLITE 1_46
+  - first:
+      213: 7475160437378113294
+    second: InteriorTilesLITE 1_47
+  - first:
+      213: 3204161783520350297
+    second: InteriorTilesLITE 1_48
+  - first:
+      213: 8385211445171400723
+    second: InteriorTilesLITE 1_49
+  - first:
+      213: -7156007571063516484
+    second: InteriorTilesLITE 1_50
+  - first:
+      213: 7731063900811013349
+    second: InteriorTilesLITE 1_51
+  - first:
+      213: 5080498554379667667
+    second: InteriorTilesLITE 1_52
+  - first:
+      213: 5727520706689369964
+    second: InteriorTilesLITE 1_53
+  - first:
+      213: -2296108216927268304
+    second: InteriorTilesLITE 1_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 289
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67e7acc8a0476410800000000000000
+      internalID: 1470214897091995503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_1
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 351
+        width: 194
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c863857980fa7900800000000000000
+      internalID: 683122766672783558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_2
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 360
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1f1e2164eddaf60800000000000000
+      internalID: 8047332501726818780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_3
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 301
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472f48c58393fd0a0800000000000000
+      internalID: -6854697193601437068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_4
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 325
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c2e086aaab551b0800000000000000
+      internalID: -5668419314922935225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_5
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 303
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49ed719df42b5fe0800000000000000
+      internalID: -1199324204277831347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_6
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 273
+        width: 94
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f6dcdb68acdbf90800000000000000
+      internalID: -6936165171021910118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_7
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 311
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7696a550ab96c2a20800000000000000
+      internalID: 3038920096242887015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_8
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 292
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f76473ca69e46cb0800000000000000
+      internalID: -4871512252153042951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_9
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 248
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba809d9a65dff2e70800000000000000
+      internalID: 9092764721342908587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_10
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 240
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b4d72723b1c28d0800000000000000
+      internalID: -2869888959058719976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_11
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 224
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1169d3e0536163650800000000000000
+      internalID: 6212177153132172817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_12
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 225
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a64acaef5d64e540800000000000000
+      internalID: 5036270542035502757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_13
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 245
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b46006c6158ab4f0800000000000000
+      internalID: -812190449929263944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_14
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 229
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e4688a38a46e580800000000000000
+      internalID: -8798262892693139811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_15
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 197
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a954ba95de8719ee0800000000000000
+      internalID: -1256089860252678758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_16
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 164
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8355bc77ccfc810800000000000000
+      internalID: 1787872391973910715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 192
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb4c00411a805360800000000000000
+      internalID: 7156371614585342956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_18
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 193
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6008fd4c958dbc000800000000000000
+      internalID: 57377300338933766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 192
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c3a180b842b5780800000000000000
+      internalID: -8693314476153619417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_20
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 195
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace49616b3ba0c950800000000000000
+      internalID: 6467357336429743818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_21
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 195
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cabfe8aaee629230800000000000000
+      internalID: 3644097002631838401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_22
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 192
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26a3001955193ca0800000000000000
+      internalID: -6036770353248491987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_23
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 192
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057d3b8c6ff45c8c0800000000000000
+      internalID: -3979686774364186800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_24
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 199
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db4736a2603025c0800000000000000
+      internalID: -4242337648729437225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_25
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 200
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8833d64418dbe00800000000000000
+      internalID: 1062147218019158180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_26
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 171
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a55f8cd7383eaa0800000000000000
+      internalID: -6132913691282810297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_27
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 160
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a290bb92cae60e0a0800000000000000
+      internalID: -6854356947144341206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 146
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6255127940f229690800000000000000
+      internalID: -7596957924658686682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_29
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 159
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3a0ce563d8a0e40800000000000000
+      internalID: 5623462349382919108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 113
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402d1599c7f429a20800000000000000
+      internalID: 3067601692759544324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_31
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 148
+        width: 13
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce466dd4a2012b80800000000000000
+      internalID: -8421446921093755185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_32
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 170
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad617fb1fa4f0d80800000000000000
+      internalID: -8282318787551597137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_33
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 166
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc1c82387a97d920800000000000000
+      internalID: 3015048316582632670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_34
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 163
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf0aef3cfb912e50800000000000000
+      internalID: 6782874021503045594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_35
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 159
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bddb45614c24e50800000000000000
+      internalID: 6792206788218182555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_36
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 64
+        width: 73
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341fc80783ec42190800000000000000
+      internalID: -7988033097246641853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_37
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 130
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270ce9c5d48eb8eb0800000000000000
+      internalID: -4716420765776428942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_38
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 133
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cf6a854083f7ff0800000000000000
+      internalID: -36248680677311357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_39
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 134
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65a25ead46640920800000000000000
+      internalID: 2955599739285054827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_40
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 131
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e571d22b87d7dcf20800000000000000
+      internalID: 3444547247347144542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_41
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 132
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067bb73b711e06160800000000000000
+      internalID: 7016855711354959712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_42
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 98
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d4fec0c8dbe4330800000000000000
+      internalID: 3697100753327836560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_43
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 101
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734da495800a2c2c0800000000000000
+      internalID: -4412788727151406025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_44
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 102
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886065ddc4556dc50800000000000000
+      internalID: 6689628085124728456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_45
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 65
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39986220eff1ecfb0800000000000000
+      internalID: -4625724591444686445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_46
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 65
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300e36e8131c8b750800000000000000
+      internalID: 6321014495600959491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_47
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 63
+        width: 94
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fd9fc00da1db760800000000000000
+      internalID: 7475160437378113294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_48
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 64
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950dc9d6a28777c20800000000000000
+      internalID: 3204161783520350297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_49
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 50
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3103bf3f1614e5470800000000000000
+      internalID: 8385211445171400723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_50
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 49
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2d0cc3701c0bc90800000000000000
+      internalID: -7156007571063516484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_51
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 31
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecafa728a14a4b60800000000000000
+      internalID: 7731063900811013349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_52
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d88faf748e818640800000000000000
+      internalID: 5080498554379667667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_53
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 0
+        width: 94
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c670aedacbd3c7f40800000000000000
+      internalID: 5727520706689369964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InteriorTilesLITE 1_54
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 0
+        width: 62
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032d134fdb59220e0800000000000000
+      internalID: -2296108216927268304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      InteriorTilesLITE 1_0: 1470214897091995503
+      InteriorTilesLITE 1_1: 683122766672783558
+      InteriorTilesLITE 1_10: -2869888959058719976
+      InteriorTilesLITE 1_11: 6212177153132172817
+      InteriorTilesLITE 1_12: 5036270542035502757
+      InteriorTilesLITE 1_13: -812190449929263944
+      InteriorTilesLITE 1_14: -8798262892693139811
+      InteriorTilesLITE 1_15: -1256089860252678758
+      InteriorTilesLITE 1_16: 1787872391973910715
+      InteriorTilesLITE 1_17: 7156371614585342956
+      InteriorTilesLITE 1_18: 57377300338933766
+      InteriorTilesLITE 1_19: -8693314476153619417
+      InteriorTilesLITE 1_2: 8047332501726818780
+      InteriorTilesLITE 1_20: 6467357336429743818
+      InteriorTilesLITE 1_21: 3644097002631838401
+      InteriorTilesLITE 1_22: -6036770353248491987
+      InteriorTilesLITE 1_23: -3979686774364186800
+      InteriorTilesLITE 1_24: -4242337648729437225
+      InteriorTilesLITE 1_25: 1062147218019158180
+      InteriorTilesLITE 1_26: -6132913691282810297
+      InteriorTilesLITE 1_27: -6854356947144341206
+      InteriorTilesLITE 1_28: -7596957924658686682
+      InteriorTilesLITE 1_29: 5623462349382919108
+      InteriorTilesLITE 1_3: -6854697193601437068
+      InteriorTilesLITE 1_30: 3067601692759544324
+      InteriorTilesLITE 1_31: -8421446921093755185
+      InteriorTilesLITE 1_32: -8282318787551597137
+      InteriorTilesLITE 1_33: 3015048316582632670
+      InteriorTilesLITE 1_34: 6782874021503045594
+      InteriorTilesLITE 1_35: 6792206788218182555
+      InteriorTilesLITE 1_36: -7988033097246641853
+      InteriorTilesLITE 1_37: -4716420765776428942
+      InteriorTilesLITE 1_38: -36248680677311357
+      InteriorTilesLITE 1_39: 2955599739285054827
+      InteriorTilesLITE 1_4: -5668419314922935225
+      InteriorTilesLITE 1_40: 3444547247347144542
+      InteriorTilesLITE 1_41: 7016855711354959712
+      InteriorTilesLITE 1_42: 3697100753327836560
+      InteriorTilesLITE 1_43: -4412788727151406025
+      InteriorTilesLITE 1_44: 6689628085124728456
+      InteriorTilesLITE 1_45: -4625724591444686445
+      InteriorTilesLITE 1_46: 6321014495600959491
+      InteriorTilesLITE 1_47: 7475160437378113294
+      InteriorTilesLITE 1_48: 3204161783520350297
+      InteriorTilesLITE 1_49: 8385211445171400723
+      InteriorTilesLITE 1_5: -1199324204277831347
+      InteriorTilesLITE 1_50: -7156007571063516484
+      InteriorTilesLITE 1_51: 7731063900811013349
+      InteriorTilesLITE 1_52: 5080498554379667667
+      InteriorTilesLITE 1_53: 5727520706689369964
+      InteriorTilesLITE 1_54: -2296108216927268304
+      InteriorTilesLITE 1_6: -6936165171021910118
+      InteriorTilesLITE 1_7: 3038920096242887015
+      InteriorTilesLITE 1_8: -4871512252153042951
+      InteriorTilesLITE 1_9: 9092764721342908587
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
